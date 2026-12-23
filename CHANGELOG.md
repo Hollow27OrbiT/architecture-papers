@@ -10,6 +10,7 @@ Read only security watcher for a lean Linux server.
 Architecture paper: [project-sentinel-architecture-paper.pdf](./project-sentinel-architecture-paper.pdf)
 
 **Latest Milestones:**
+- **Tier 1.1 (Dec 23, 2026): Read only baseline and reverted edit detection. Shipped and verified.** The approved baseline moved to a root owned file the watcher account cannot write, the no network probe now catches edits reverted between polls, and both watchers run in their own user namespace. 64 of 64 tests passing. systemd exposure score 1.5 to 1.3 on both watchers.
 - **Tier 1 (Dec 23, 2026): Hardening. Shipped and verified.** Unprivileged sandboxed services, self monitoring, an approved file baseline, an anti tamper watchdog, a reliable alert outbox, a hash chained audit trail and CIS inspired posture scoring. 46 of 46 tests passing. systemd exposure score 8.8 to 1.5.
 - **Tier 2 (coming soon): Commercial and multi tenant.** Workload isolation, guardrails as code, egress policy and write only off host telemetry.
 
@@ -21,7 +22,8 @@ Shared memory service for an autonomous agent fleet.
 Architecture paper: [brain-api-architecture-paper.pdf](./brain-api-architecture-paper.pdf)
 
 **Latest Milestones:**
-- **Phase 1.5 (Dec 23, 2026): Identity, Trust, and Outcome Learning. Shipped and verified.** Added a token identity for every agent, strict scope isolation, server enforced trust levels, facts with validity dates, a pinned core, retrieval logging with task outcomes, and a review queue for proposed changes. 82 of 82 tests passing. Top 5 recall on a self written benchmark rose from 78.7% to 100%. About 15 MB of service memory under a 128 MB cap.
+- **Paper revision (Dec 23, 2026):** Added top 1 accuracy (41 to 59 of 61) beside top 5 recall (48 to 61), explained past value scoring, clarified that the outcome loop starts empty and is agent reported, noted the open Phase 2 embedding and ranking decisions, and restored exact citation titles.
+- **Phase 1.5 (Dec 23, 2026): Identity, Trust, and Outcome Learning. Shipped and verified.** Added a token identity for every agent, strict scope isolation, server enforced trust levels, facts with validity dates, a pinned core, retrieval logging with outcome feedback, and a review queue for proposed changes. 82 of 82 tests passing. Top 5 recall on a self written benchmark rose from 78.7% to 100% (all gains on synonym questions), and top 1 accuracy from 41 to 59 of 61. About 15 MB of service memory under a 128 MB cap.
 - **Phase 2 (coming soon): PostgreSQL and `pgvector`.** Semantic retrieval behind the same API contract, planned for the upcoming server upgrade.
 
 ---
