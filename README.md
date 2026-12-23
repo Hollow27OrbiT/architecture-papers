@@ -1,6 +1,6 @@
 # Architecture Papers
 
-Public engineering architecture papers and system design write-ups by Timothy Moore.
+Public engineering architecture papers, system design write-ups, and production shipping logs by Timothy Moore.
 
 ## Papers
 
@@ -18,3 +18,10 @@ This 5-page architecture paper documents `bot-memory`, a lightweight, storage-ag
 - **Clean Phase 2 scaling path:** Swaps from SQLite FTS5 to PostgreSQL, `JSONB`, and `pgvector` behind the exact same API contract with zero agent rewrites.
 
 [Read the full 5-page PDF](./brain-api-architecture-paper.pdf)
+
+## Production Shipping Logs
+
+Live shipping milestones and traction across production web applications:
+- **[Live Product Shipping Logs (`CHANGELOG.md`)](./CHANGELOG.md)**
+  - **Faithfulness.xyz (`v1.64.0`, 64+ releases):** [faithfulness.xyz/whats-new](https://faithfulness.xyz/whats-new)
+  - **Next Hang (`v1.56.0`, 56 releases):** [nexthang.xyz/whats-new](https://nexthang.xyz/whats-new)
