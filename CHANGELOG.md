@@ -28,6 +28,16 @@ Architecture paper: [brain-api-architecture-paper.pdf](./brain-api-architecture-
 
 ---
 
+## Canon
+
+Deterministic scripture verification gate for [faithfulness.xyz](https://faithfulness.xyz).
+Architecture and API doc: [canon.md](./canon.md)
+
+**Latest Milestones:**
+- **Production verification gate (Dec 2026): Deterministic scripture and transcript checks. Live.** Verifies citations against public domain translations (KJV, WEB, ASV, Darby, Douay-Rheims 1899, Bible in Basic English, Young's Literal Translation), refuses unlicensed copyrighted texts, grades sermon transcripts with hard fail gates, logs verdicts in Postgres (or embedded PGLite) without storing drafts, and generates social review drafts strictly from verified verses.
+
+---
+
 ## Faithfulness.xyz (`v1.64.0`)
 
 Free, ad-free public daily devotional and Scripture study web application.

@@ -42,6 +42,19 @@ Small servers carry real workloads and often get the weakest monitoring. This 6 
 
 [Read the full 6 page PDF](./project-sentinel-architecture-paper.pdf)
 
+### [Canon: Deterministic Scripture Verification Gate](./canon.md)
+
+Canon checks scripture instead of writing it. It is the deterministic verification gate for [faithfulness.xyz](https://faithfulness.xyz), verifying citations against public domain Bible texts, refusing copyrighted translations without a connected license, and holding anything it cannot confirm.
+
+**Shipped and in production**
+- **Deterministic pipeline:** No model writes scripture. References are parsed, fetched from public domain sources, and matched by normalized token overlap.
+- **Fail closed verdicts:** Returns `pass`, `review`, or `hold` (`publishable: false`), and never fills in missing verses.
+- **Transcript grading:** Scores sermon transcripts with a gated rubric where a single missing or invented verse forces a fail even at high token overlap.
+- **Minimal logging:** Logs date, reference, verdict, and human approval in Postgres (with embedded PGLite fallback) without storing the draft itself.
+- **Publishing workflow:** Generates review drafts for X, TikTok, Instagram, and LinkedIn strictly from the verified verse supplied.
+
+[Read the full Canon architecture and API write-up](./canon.md)
+
 ## Ugh Money Gone: Working Papers and Field Notes
 
 [Ugh Money Gone](https://ughmoneygone.com) is Timothy Moore's personal finance guide site, built around the free ebook *UGH Money Gone*, a practical guide to long-term wealth in 12 chapters plus 2 bonus chapters. Alongside the ebook, the site publishes two research series: Working Papers and Field Notes.
