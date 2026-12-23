@@ -42,9 +42,28 @@ Small servers carry real workloads and often get the weakest monitoring. This 6 
 
 [Read the full 6 page PDF](./project-sentinel-architecture-paper.pdf)
 
+## Ugh Money Gone: Working Papers and Field Notes
+
+[Ugh Money Gone](https://ughmoneygone.com) is Timothy Moore's personal finance guide site, built around the free ebook *UGH Money Gone*, a practical guide to long-term wealth in 12 chapters plus 2 bonus chapters. Alongside the ebook, the site publishes two research series: Working Papers and Field Notes.
+
+### Working Papers
+
+Research by Timothy Moore, released before formal publication so it can be read and argued with. Index: [ughmoneygone.com/papers](https://ughmoneygone.com/papers)
+
+- **[WP-001: Running Out of Money in the Richest Nation](https://ughmoneygone.com/papers/running-out-of-money-in-the-richest-nation)** (issued Nov 27, 2026, 36 pages). Subtitle: *Bankruptcy, Debt-Based Money and the AI Shock*. Examines why household bankruptcies persist in the richest nation, how money that enters the economy as credit reaches households without assets, and what AI driven job displacement could add to consumer bankruptcy filings. [Read online](https://ughmoneygone.com/papers/running-out-of-money-in-the-richest-nation/read)
+
+### Field Notes
+
+Short, timely articles from Timothy Moore on money, markets and what matters now. Index: [ughmoneygone.com/notes/](https://ughmoneygone.com/notes/)
+
+- **[FN-003: Two AI Security Stories Everyone Is Mixing Up: The Immediate Fraud Risk and the Long-Term Encryption Shift](https://ughmoneygone.com/notes/two-ai-security-stories-fraud-risk-encryption-shift)** (Dec 11, 2026). Separates today's account fraud and unemployment system attacks from the longer term shift to post-quantum encryption, with practical steps that protect people now.
+- **[FN-002: Proof of Control: AI, Quantum Computing and the Cryptographic Foundations of Money](https://ughmoneygone.com/notes/proof-of-control-ai-quantum-bitcoin)** (Dec 4, 2026). Uses the December 3 quantum sell-off to explain why a broken hash forges history while a broken signature scheme forges consent, and why Bitcoin's hardest quantum upgrade is political.
+- **[FN-001: Bitcoin Fell 26%. Digital Credit Fell 6 to 15%. Here's Why, and Here's the Catch.](https://ughmoneygone.com/notes/bitcoin-crashed-boring-stuff-barely-blinked)** (Nov 29, 2026). Compares Bitcoin's November decline with crypto backed preferred stock, covering yields, price support, seniority and the risks behind digital credit.
+
 ## Production Shipping Logs
 
 Live shipping milestones and traction across production web applications:
 - **[Live Product Shipping Logs (`CHANGELOG.md`)](./CHANGELOG.md)**
   - **Faithfulness.xyz (`v1.64.0`, 64+ releases):** [faithfulness.xyz/whats-new](https://faithfulness.xyz/whats-new)
   - **Next Hang (`v1.56.0`, 56 releases):** [nexthang.xyz/whats-new](https://nexthang.xyz/whats-new)
+  - **Ugh Money Gone:** [ughmoneygone.com](https://ughmoneygone.com), with [Working Papers](https://ughmoneygone.com/papers) and [Field Notes](https://ughmoneygone.com/notes/)

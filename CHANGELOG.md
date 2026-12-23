@@ -56,3 +56,24 @@ Full live release log: [nexthang.xyz/whats-new](https://nexthang.xyz/whats-new)
 - **v1.54.0 and v1.53.0 (Dec 11 to Dec 12, 2026): Self-Hosted Infrastructure and Email Relay.** Migrated background infrastructure to a dedicated virtual private server to reduce AI credit overhead, routed email delivery through an HTTPS relay with automated welcome emails and resend tracking, and shipped Promote Your Event plus sponsor logo uploads.
 - **v1.52.0 and v1.51.0 (Dec 5, 2026): Admin Operations and Crew Targeting.** Added tabbed admin workflows (Inbox, Hangs, Members and Crews, Overview), collapsible archive sections, and crew-scoped hang publishing.
 - **Core Platform (v1.0.0 to v1.50.0):** Built invite-code onboarding, 21+ age gating, realtime Lounge chat, 1:1 DMs, self-hosted Web Push (VAPID), XP and 10-tier leaderboards, photo drops, polls, and hardened role isolation with row-level security.
+
+---
+
+## Ugh Money Gone
+
+Personal finance guide site by Timothy Moore, home of the free ebook *UGH Money Gone* (12 chapters plus 2 bonus chapters), the Working Papers research series and the Field Notes articles.
+Live site: [ughmoneygone.com](https://ughmoneygone.com)
+
+**Working Papers:** [ughmoneygone.com/papers](https://ughmoneygone.com/papers)
+- **[WP-001: Running Out of Money in the Richest Nation](https://ughmoneygone.com/papers/running-out-of-money-in-the-richest-nation)** (issued Nov 27, 2026). *Bankruptcy, Debt-Based Money and the AI Shock.* A 36 page working paper on household bankruptcy, debt based money and the AI shock to jobs, including a calibrated scenario model of how AI displacement could add to consumer bankruptcy filings over a decade. [Read online](https://ughmoneygone.com/papers/running-out-of-money-in-the-richest-nation/read)
+
+**Field Notes:** [ughmoneygone.com/notes/](https://ughmoneygone.com/notes/)
+- **[FN-003: Two AI Security Stories Everyone Is Mixing Up: The Immediate Fraud Risk and the Long-Term Encryption Shift](https://ughmoneygone.com/notes/two-ai-security-stories-fraud-risk-encryption-shift)** (Dec 11, 2026). Unemployment system fraud, rising cybercrime and the encryption headlines behind recent market reactions, with the practical steps that protect people now.
+- **[FN-002: Proof of Control: AI, Quantum Computing and the Cryptographic Foundations of Money](https://ughmoneygone.com/notes/proof-of-control-ai-quantum-bitcoin)** (Dec 4, 2026). Why the December 3 quantum sell-off matters, and why Bitcoin's hardest upgrade is political.
+- **[FN-001: Bitcoin Fell 26%. Digital Credit Fell 6 to 15%. Here's Why, and Here's the Catch.](https://ughmoneygone.com/notes/bitcoin-crashed-boring-stuff-barely-blinked)** (Nov 29, 2026). Bitcoin's November decline versus crypto backed preferred stock: yields, price support, seniority and the risks behind digital credit.
+
+**Latest Milestones:**
+- **FN-003 (Dec 11, 2026): AI security Field Note published.** Distinguishes the immediate fraud risk from the long term encryption shift.
+- **FN-002 (Dec 4, 2026): Proof of Control published.** Examines AI, quantum computing and the cryptographic foundations of money.
+- **FN-001 and Field Notes launch (Nov 29, 2026): Field Notes series opened.** First note compares Bitcoin's November drop with digital credit products.
+- **WP-001 (Nov 27, 2026): Working Papers series opened.** First working paper, 36 pages, released with an online reader and PDF.
