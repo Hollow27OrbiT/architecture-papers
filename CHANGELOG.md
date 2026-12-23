@@ -76,6 +76,7 @@ Personal finance guide site by Timothy Moore, home of the free ebook *UGH Money 
 Live site: [ughmoneygone.com](https://ughmoneygone.com)
 
 **Working Papers:** [ughmoneygone.com/papers](https://ughmoneygone.com/papers)
+- **[WP-002: The Fractured Ladder](https://ughmoneygone.com/papers/the-fractured-ladder)** (issued Dec 23, 2026). *Homelessness, Housing and Fentanyl in America's Richest Cities.* 14 pages. Why the richest coastal cities have so many people with no home: the lower rungs of the housing ladder were removed, and fentanyl made the fall far more deadly. [Read online](https://ughmoneygone.com/papers/the-fractured-ladder/read)
 - **[WP-001: Running Out of Money in the Richest Nation](https://ughmoneygone.com/papers/running-out-of-money-in-the-richest-nation)** (issued Nov 27, 2026). *Bankruptcy, Debt-Based Money and the AI Shock.* A 36 page working paper on household bankruptcy, debt based money and the AI shock to jobs, including a calibrated scenario model of how AI displacement could add to consumer bankruptcy filings over a decade. [Read online](https://ughmoneygone.com/papers/running-out-of-money-in-the-richest-nation/read)
 
 **Field Notes:** [ughmoneygone.com/notes/](https://ughmoneygone.com/notes/)
@@ -84,6 +85,7 @@ Live site: [ughmoneygone.com](https://ughmoneygone.com)
 - **[FN-001: Bitcoin Fell 26%. Digital Credit Fell 6 to 15%. Here's Why, and Here's the Catch.](https://ughmoneygone.com/notes/bitcoin-crashed-boring-stuff-barely-blinked)** (Nov 29, 2026). Bitcoin's November decline versus crypto backed preferred stock: yields, price support, seniority and the risks behind digital credit.
 
 **Latest Milestones:**
+- **WP-002 (Dec 23, 2026): Working Paper published.** The Fractured Ladder.
 - **FN-003 (Dec 11, 2026): AI security Field Note published.** Distinguishes the immediate fraud risk from the long term encryption shift.
 - **FN-002 (Dec 4, 2026): Proof of Control published.** Examines AI, quantum computing and the cryptographic foundations of money.
 - **FN-001 and Field Notes launch (Nov 29, 2026): Field Notes series opened.** First note compares Bitcoin's November drop with digital credit products.

@@ -63,6 +63,7 @@ Canon checks scripture instead of writing it. It is the deterministic verificati
 
 Research by Timothy Moore, released before formal publication so it can be read and argued with. Index: [ughmoneygone.com/papers](https://ughmoneygone.com/papers)
 
+- **[WP-002: The Fractured Ladder](https://ughmoneygone.com/papers/the-fractured-ladder)** (issued Dec 23, 2026, 14 pages). Subtitle: *Homelessness, Housing and Fentanyl in America's Richest Cities*. Why the richest coastal cities have so many people with no home: the lower rungs of the housing ladder were removed, and fentanyl made the fall far more deadly. [Read online](https://ughmoneygone.com/papers/the-fractured-ladder/read)
 - **[WP-001: Running Out of Money in the Richest Nation](https://ughmoneygone.com/papers/running-out-of-money-in-the-richest-nation)** (issued Nov 27, 2026, 36 pages). Subtitle: *Bankruptcy, Debt-Based Money and the AI Shock*. Examines why household bankruptcies persist in the richest nation, how money that enters the economy as credit reaches households without assets, and what AI driven job displacement could add to consumer bankruptcy filings. [Read online](https://ughmoneygone.com/papers/running-out-of-money-in-the-richest-nation/read)
 
 ### Field Notes
