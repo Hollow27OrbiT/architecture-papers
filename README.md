@@ -23,6 +23,22 @@ This 6 page architecture paper documents `bot-memory`, a lightweight, storage ag
 
 [Read the full 6 page PDF](./brain-api-architecture-paper.pdf)
 
+### [Project Sentinel: Least Privilege Security Monitoring for a Lean Linux Server](./project-sentinel-architecture-paper.pdf)
+
+Small servers carry real workloads and often get the weakest monitoring. This 5 page architecture paper documents Project Sentinel, a compact read only security watcher built with the Python standard library, SQLite and systemd.
+
+**Tier 1: shipped and verified**
+- **Least privilege:** The watcher services run unprivileged with an empty capability set. systemd exposure score moved from 8.8 to 1.5 (lower is better).
+- **Approved baseline:** 41 files held against an owner approved integrity baseline. Changes stay flagged until approved or reverted.
+- **Durable alerts and audit:** A persistent retry outbox and SHA-256 hash chained incidents and logs.
+- **Tested:** 46 of 46 automated tests passing on the build host and the server.
+- **Posture:** A lightweight CIS inspired check scoring 90 of 100 on the live server.
+
+**Tier 2: coming soon**
+- Commercial and multi tenant controls: workload isolation, guardrails as code, egress policy and write only off host telemetry. Planned and not yet shipped.
+
+[Read the full 5 page PDF](./project-sentinel-architecture-paper.pdf)
+
 ## Production Shipping Logs
 
 Live shipping milestones and traction across production web applications:

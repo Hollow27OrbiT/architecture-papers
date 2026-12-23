@@ -4,6 +4,17 @@ Public milestone summary of production web applications built and maintained by 
 
 ---
 
+## Project Sentinel
+
+Read only security watcher for a lean Linux server.
+Architecture paper: [project-sentinel-architecture-paper.pdf](./project-sentinel-architecture-paper.pdf)
+
+**Latest Milestones:**
+- **Tier 1 (Dec 23, 2026): Hardening. Shipped and verified.** Unprivileged sandboxed services, self monitoring, an approved file baseline, an anti tamper watchdog, a reliable alert outbox, a hash chained audit trail and CIS inspired posture scoring. 46 of 46 tests passing. systemd exposure score 8.8 to 1.5.
+- **Tier 2 (coming soon): Commercial and multi tenant.** Workload isolation, guardrails as code, egress policy and write only off host telemetry.
+
+---
+
 ## Brain API (`bot-memory`)
 
 Shared memory service for an autonomous agent fleet.
