@@ -4,6 +4,17 @@ Public milestone summary of production web applications built and maintained by 
 
 ---
 
+## Brain API (`bot-memory`)
+
+Shared memory service for an autonomous agent fleet.
+Architecture paper: [brain-api-architecture-paper.pdf](./brain-api-architecture-paper.pdf)
+
+**Latest Milestones:**
+- **Phase 1.5 (Dec 23, 2026): Identity, Trust, and Outcome Learning. Shipped and verified.** Added a token identity for every agent, strict scope isolation, server enforced trust levels, facts with validity dates, a pinned core, retrieval logging with task outcomes, and a review queue for proposed changes. 82 of 82 tests passing. Top 5 recall on a self written benchmark rose from 78.7% to 100%. About 15 MB of service memory under a 128 MB cap.
+- **Phase 2 (coming soon): PostgreSQL and `pgvector`.** Semantic retrieval behind the same API contract, planned for the upcoming server upgrade.
+
+---
+
 ## Faithfulness.xyz (`v1.64.0`)
 
 Free, ad-free public daily devotional and Scripture study web application.
