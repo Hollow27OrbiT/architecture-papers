@@ -31,9 +31,10 @@ Architecture paper: [brain-api-architecture-paper.pdf](./brain-api-architecture-
 ## Canon
 
 Deterministic scripture verification gate for [faithfulness.xyz](https://faithfulness.xyz).
-Architecture and API doc: [canon.md](./canon.md)
+Architecture paper: [canon-architecture-paper.pdf](./canon-architecture-paper.pdf)
 
 **Latest Milestones:**
+- **Architecture paper (Dec 23, 2026):** Canon is now published as a 4 page styled architecture paper PDF, matching the Brain API and Project Sentinel papers.
 - **Production verification gate (Dec 2026): Deterministic scripture and transcript checks. Live.** Verifies citations against public domain translations (KJV, WEB, ASV, Darby, Douay-Rheims 1899, Bible in Basic English, Young's Literal Translation), refuses unlicensed copyrighted texts, grades sermon transcripts with hard fail gates, logs verdicts in Postgres (or embedded PGLite) without storing drafts, and generates social review drafts strictly from verified verses.
 
 ---

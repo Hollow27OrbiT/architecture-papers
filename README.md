@@ -42,9 +42,9 @@ Small servers carry real workloads and often get the weakest monitoring. This 6 
 
 [Read the full 6 page PDF](./project-sentinel-architecture-paper.pdf)
 
-### [Canon: Deterministic Scripture Verification Gate](./canon.md)
+### [Canon: Deterministic Scripture Verification Gate](./canon-architecture-paper.pdf)
 
-Canon checks scripture instead of writing it. It is the deterministic verification gate for [faithfulness.xyz](https://faithfulness.xyz), verifying citations against public domain Bible texts, refusing copyrighted translations without a connected license, and holding anything it cannot confirm.
+Canon checks scripture instead of writing it. It is the deterministic verification gate for [faithfulness.xyz](https://faithfulness.xyz), verifying citations against public domain Bible texts, refusing copyrighted translations without a connected license, and holding anything it cannot confirm. This 4 page architecture paper covers its design principles, verification pipeline, verdicts, translation policy, storage and privacy boundary, and HTTP API.
 
 **Shipped and in production**
 - **Deterministic pipeline:** No model writes scripture. References are parsed, fetched from public domain sources, and matched by normalized token overlap.
@@ -53,7 +53,7 @@ Canon checks scripture instead of writing it. It is the deterministic verificati
 - **Minimal logging:** Logs date, reference, verdict, and human approval in Postgres (with embedded PGLite fallback) without storing the draft itself.
 - **Publishing workflow:** Generates review drafts for X, TikTok, Instagram, and LinkedIn strictly from the verified verse supplied.
 
-[Read the full Canon architecture and API write-up](./canon.md)
+[Read the full 4 page PDF](./canon-architecture-paper.pdf)
 
 ## Ugh Money Gone: Working Papers and Field Notes
 
