@@ -42,6 +42,18 @@ Small servers carry real workloads and often get the weakest monitoring. This 6 
 
 [Read the full 6 page PDF](./project-sentinel-architecture-paper.pdf)
 
+### [Project Sentinel Field Report: Enterprise Grade Security for Small and Medium Businesses](./sentinel-smb-security-incident-report-2026-12-24.pdf)
+
+A 5 page public security brief and incident report analyzing 41,736 logged security events across a 14 day live production window (December 11 to 24, 2026) on a single lean Linux server, showing how small and medium businesses can achieve enterprise grade perimeter defense and cryptographic audit integrity without enterprise cloud bloat.
+
+**Key verified outcomes**
+- **Zero unauthorized access:** 39,202 automated SSH probes across 191 unique source IPs and 124 subnets stopped with zero unauthorized logins.
+- **Over 95% drop in attack volume:** Peak daily volume fell from 10,513 events before December 17 hardening to 215 to 538 events per day afterward.
+- **Five layer defense in depth:** Combines SSH key only access, kernel level Spamhaus DROP filtering across 1,632 known hostile CIDRs, per IP SSH and web burst throttling, Fail2Ban recidive 7 day escalation, and unprivileged Project Sentinel file integrity monitoring.
+- **Verifiable audit trail:** All three SHA-256 hash chained audit logs verified intact with zero drifted baseline files and 76 of 76 automated tests passing.
+
+[Read the full 5 page PDF](./sentinel-smb-security-incident-report-2026-12-24.pdf)
+
 ### [Canon: Deterministic Scripture Verification Gate](./canon-architecture-paper.pdf)
 
 Canon checks scripture instead of writing it. It is the deterministic verification gate for [faithfulness.xyz](https://faithfulness.xyz), verifying citations against public domain Bible texts, refusing copyrighted translations without a connected license, and holding anything it cannot confirm. This 4 page architecture paper covers its design principles, verification pipeline, verdicts, translation policy, storage and privacy boundary, and HTTP API.
