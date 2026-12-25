@@ -1,8 +1,30 @@
-# Architecture Papers
+# Hollow27OrbiT: Governed Autonomous Infrastructure
 
-Public engineering architecture papers, system design write-ups, and production shipping logs by Timothy Moore.
+Public architecture papers, live security field reports, and production shipping logs by **Timothy Moore**.
 
-## Papers
+Hollow27OrbiT builds **governed autonomous infrastructure**: autonomous systems that retain useful knowledge, verify their own outputs, and operate continuously without surrendering control over trust, identity, or operational integrity.
+
+## How the System Fits Together
+
+Rather than standalone experiments, each architecture paper documents one core layer of the same governed stack:
+
+- **Shared Memory ([Brain API / `bot-memory`](./brain-api-architecture-paper.pdf)):** Gives an autonomous agent fleet typed, scope isolated memory with validity windows, standing core rules, and outcome feedback on a lean footprint.
+- **Security and Runtime Boundaries ([Project Sentinel](./project-sentinel-architecture-paper.pdf)):** Runs least privilege, read only monitoring with root owned file integrity baselines, hash chained audit logs, and strict runtime boundaries.
+- **Deterministic Verification ([Canon](./canon-architecture-paper.pdf)):** Acts as a fail closed verification gate that checks citations against primary public domain sources before anything publishes.
+- **Live Production Proof ([SMB Security Field Report](./sentinel-smb-security-incident-report-2026-12-24.pdf)):** Documents 41,736 real security events across 14 live days on a single lean Linux server with zero unauthorized logins and an over 95% drop in attack volume.
+
+## Architecture Papers Index
+
+| Paper | Layer | Scope | PDF |
+| --- | --- | --- | --- |
+| **Brain API (`bot-memory`)** | Shared Memory | Scope first multi agent memory architecture (Phase 1.5 shipped, Phase 2 planned) | [7 page PDF](./brain-api-architecture-paper.pdf) |
+| **Project Sentinel** | Security and Boundaries | Least privilege security monitoring for a lean Linux server (Tier 1.1 shipped, Tier 2 planned) | [6 page PDF](./project-sentinel-architecture-paper.pdf) |
+| **Project Sentinel Field Report** | Live Production Proof | 14 day analysis of 41,736 live security events for small and medium businesses | [5 page PDF](./sentinel-smb-security-incident-report-2026-12-24.pdf) |
+| **Canon** | Verification Gate | Deterministic scripture verification gate for faithfulness.xyz | [4 page PDF](./canon-architecture-paper.pdf) |
+
+---
+
+## Paper Summaries
 
 ### [Brain API (`bot-memory`): Scope First Multi Agent Memory Architecture](./brain-api-architecture-paper.pdf)
 
