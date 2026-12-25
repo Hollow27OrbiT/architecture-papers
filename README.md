@@ -69,7 +69,7 @@ Canon checks scripture instead of writing it. It is the deterministic verificati
 
 ## Ugh Money Gone: Working Papers and Field Notes
 
-[Ugh Money Gone](https://ughmoneygone.com) is Timothy Moore's personal finance guide site, built around the free ebook *UGH Money Gone*, a practical guide to long-term wealth in 12 chapters plus 2 bonus chapters. Alongside the ebook, the site publishes two research series: Working Papers and Field Notes.
+[Ugh Money Gone](https://ughmoneygone.com) is Timothy Moore's personal finance guide site, built around the free ebook *UGH Money Gone* (2027 Edition, V5), a practical guide to long term wealth in 12 chapters plus 2 bonus chapters, with physical editions coming soon (hard copy print book, 54 card playing deck, flashcard deck, and complete bundle). Alongside the ebook, the site publishes two research series: Working Papers and Field Notes.
 
 ### Working Papers
 
@@ -90,6 +90,6 @@ Short, timely articles from Timothy Moore on money, markets and what matters now
 
 Live shipping milestones and traction across production web applications:
 - **[Live Product Shipping Logs (`CHANGELOG.md`)](./CHANGELOG.md)**
-  - **Faithfulness.xyz (`v1.64.0`, 64+ releases):** [faithfulness.xyz/whats-new](https://faithfulness.xyz/whats-new)
-  - **Next Hang (`v1.56.0`, 56 releases):** [nexthang.xyz/whats-new](https://nexthang.xyz/whats-new)
-  - **Ugh Money Gone:** [ughmoneygone.com](https://ughmoneygone.com), with [Working Papers](https://ughmoneygone.com/papers) and [Field Notes](https://ughmoneygone.com/notes/)
+  - **Faithfulness.xyz (`v1.64.0+`, 64+ releases):** [faithfulness.xyz/whats-new](https://faithfulness.xyz/whats-new) (live Bible and Blog search, private verse notes, Monday Night Prayers, and auth lockdown)
+  - **Next Hang (`v1.56.0+`, 56+ releases):** [nexthang.xyz/whats-new](https://nexthang.xyz/whats-new) (one time OTP invite sign in and auth lockdown)
+  - **Ugh Money Gone (2027 Edition, V5):** [ughmoneygone.com](https://ughmoneygone.com), with physical editions coming soon, [Working Papers](https://ughmoneygone.com/papers), and [Field Notes](https://ughmoneygone.com/notes/)

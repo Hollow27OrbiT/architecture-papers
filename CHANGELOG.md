@@ -10,6 +10,7 @@ Read only security watcher for a lean Linux server.
 Architecture paper: [project-sentinel-architecture-paper.pdf](./project-sentinel-architecture-paper.pdf)
 
 **Latest Milestones:**
+- **SMB Field Report and Live Hardening (Dec 24, 2026): Shipped and verified.** Published the 5 page SMB Security Incident and Hardening Report analyzing 41,736 logged events and 39,202 blocked SSH probes with zero unauthorized logins ([sentinel-smb-security-incident-report-2026-12-24.pdf](./sentinel-smb-security-incident-report-2026-12-24.pdf)). Disabled SSH forwarding, moved `bot-memory` to a locked service account, and reached 100 of 100 baseline posture on the live server.
 - **Tier 1.1 (Dec 23, 2026): Read only baseline and reverted edit detection. Shipped and verified.** The approved baseline moved to a root owned file the watcher account cannot write, the no network probe now catches edits reverted between polls, and both watchers run in their own user namespace. 64 of 64 tests passing. systemd exposure score 1.5 to 1.3 on both watchers.
 - **Tier 1 (Dec 23, 2026): Hardening. Shipped and verified.** Unprivileged sandboxed services, self monitoring, an approved file baseline, an anti tamper watchdog, a reliable alert outbox, a hash chained audit trail and CIS inspired posture scoring. 46 of 46 tests passing. systemd exposure score 8.8 to 1.5.
 - **Tier 2 (coming soon): Commercial and multi tenant.** Workload isolation, guardrails as code, egress policy and write only off host telemetry.
@@ -45,6 +46,7 @@ Free, ad-free public daily devotional and Scripture study web application.
 Full live release log: [faithfulness.xyz/whats-new](https://faithfulness.xyz/whats-new)
 
 **Latest Milestones (64+ releases since June 2026):**
+- **Search, Verse Notes, Monday Night Prayers, and Security Hardening (Dec 22 to Dec 24, 2026): Shipped and verified.** Added instant live search with suggestions across all 66 Bible books (`/bible`), full keyword and verse search on the Blog (`/blog`), private verse notes inside the Bible reader, and a six week scheduled rotation of Monday Night Prayers (Dec 28, 2026 through Feb 1, 2027). Cleaned up dependencies (including Zod 4) and locked down public auth signup and unused OAuth endpoints.
 - **v1.64.0 (Dec 20, 2026): Library Expansion and Illustrated Reader.** Published *Live Life How God Meant It: Kids' Edition* (eight illustrated graphic study stories, mobile and desktop page reader, plain-text option, and printable PDF with a seven-day challenge), plus a preview of the upcoming adult novel.
 - **v1.63.0 (Dec 13, 2026): Dedicated Knowledge Backend for Lum, Voice Chat, and Renewed Daily Spark.** Connected Ask Lum to a private knowledge server holding every devotion, essay, topic, 120 Biblical Virtues, and Spark card, synced daily at 9:00 AM PT with graceful fallback. Added optional voice conversation inside Chat with Lum, renewed Spark the Lamp with 60 Biblical Virtues paired with verbatim World English Bible verses, upgraded the Bible reader chapter routing and multi-part Read Aloud, and expanded Lum's seasonal wardrobe to 22 outfits.
 - **Core Platform (v1.0.0 to v1.62.0):** Built morning, midday, and evening devotionals on a 90-day cycle, Community Prayer Wall, reading plans, essays, quick Bible studies, SEO and structured metadata, and a privacy-first no-sign-in architecture.
@@ -61,7 +63,8 @@ Full live release log: [nexthang.xyz/whats-new](https://nexthang.xyz/whats-new)
 - **Engagement:** 99% mobile usage, 54 passes claimed, 161 curated hangs (capacity capped at 30), 60 DMs, 16 Lounge messages, 53 hype photos, and 25 game sessions.
 - **Traffic (Nov 1 to Nov 27, 2026):** 331 visits, 1,212 page views, 23% bounce rate, and 51s average session duration.
 
-**Latest Milestones (56 releases since June 2026):**
+**Latest Milestones (56+ releases since June 2026):**
+- **One Time OTP Auth Hardening (Dec 24, 2026): Shipped and verified.** Replaced password return on invite code entry with one time verification token sign in and rate limiting, disabled direct public signup endpoints, and verified the closure with outside in bypass retesting.
 - **v1.56.0 (Dec 13, 2026): Shared Dining Directory.** Added in-app Add Spot workflows for hosts and admins inside Reserve a Table with shared persistence, walk-in labeling, and faster Memories feed access.
 - **v1.55.0 (Dec 12, 2026): Reserve a Table.** Launched a curated Las Vegas restaurant directory with cuisine filters, group dining notes, and external booking links.
 - **v1.54.0 and v1.53.0 (Dec 11 to Dec 12, 2026): Self-Hosted Infrastructure and Email Relay.** Migrated background infrastructure to a dedicated virtual private server to reduce AI credit overhead, routed email delivery through an HTTPS relay with automated welcome emails and resend tracking, and shipped Promote Your Event plus sponsor logo uploads.
@@ -72,7 +75,7 @@ Full live release log: [nexthang.xyz/whats-new](https://nexthang.xyz/whats-new)
 
 ## Ugh Money Gone
 
-Personal finance guide site by Timothy Moore, home of the free ebook *UGH Money Gone* (12 chapters plus 2 bonus chapters), the Working Papers research series and the Field Notes articles.
+Personal finance guide site by Timothy Moore, home of the free ebook *UGH Money Gone* (2027 Edition, V5; 12 chapters plus 2 bonus chapters), an upcoming physical collection, the Working Papers research series, and the Field Notes articles.
 Live site: [ughmoneygone.com](https://ughmoneygone.com)
 
 **Working Papers:** [ughmoneygone.com/papers](https://ughmoneygone.com/papers)
@@ -85,6 +88,7 @@ Live site: [ughmoneygone.com](https://ughmoneygone.com)
 - **[FN-001: Bitcoin Fell 26%. Digital Credit Fell 6 to 15%. Here's Why, and Here's the Catch.](https://ughmoneygone.com/notes/bitcoin-crashed-boring-stuff-barely-blinked)** (Nov 29, 2026). Bitcoin's November decline versus crypto backed preferred stock: yields, price support, seniority and the risks behind digital credit.
 
 **Latest Milestones:**
+- **2027 Edition (V5) and Physical Editions Coming Soon (Dec 24, 2026): Live.** Shipped the updated 2027 Edition (V5) ebook across `/download` and `/read`, and added the Coming Soon showcase for the hard copy print edition, 54 card playing deck (52 tips plus 2 jokers), personal finance flashcard deck, and complete bundle.
 - **WP-002 (Dec 23, 2026): Working Paper published.** The Fractured Ladder.
 - **FN-003 (Dec 11, 2026): AI security Field Note published.** Distinguishes the immediate fraud risk from the long term encryption shift.
 - **FN-002 (Dec 4, 2026): Proof of Control published.** Examines AI, quantum computing and the cryptographic foundations of money.
