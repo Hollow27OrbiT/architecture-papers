@@ -4,6 +4,25 @@ Public milestone summary of production web applications built and maintained by 
 
 ---
 
+## Two Server Architecture
+
+Dedicated production Linux host plus an isolated staging, off host encrypted backup and external watchdog Linux host.
+
+**Latest Milestones:**
+- **Two server production and staging architecture (Dec 26, 2026): Live and verified.** Production runs on a 4 vCPU, 8 GB RAM NVMe host. The former production server became an isolated staging, backup and watchdog host with zero production secrets. Public port 22 is closed on both hosts, administration and daily AES-256 encrypted backups run over a private WireGuard mesh VPN, both hosts use default deny inbound and outbound firewalls, and a 5 minute external watchdog checks production HTTPS health, TLS certificate lifetime, closed production SSH and backup freshness. A full restore drill matched production records byte for byte.
+
+---
+
+## Lean AI Governance Stack
+
+Separating advisory AI review from deterministic enforcement.
+Architecture paper: [lean-ai-governance-stack-architecture-paper.pdf](./lean-ai-governance-stack-architecture-paper.pdf)
+
+**Latest Milestones:**
+- **Phase 1 core reference implementation (Dec 26, 2026): Built and verified.** Machine readable constitution with strict precedence, canonical request digests, payload tamper rejection, single use grant replay rejection, tool call rate caps, untrusted content write blocking and Tier 2 human approval enforcement. 15 of 15 self tests passing. Shadow mode for Tier 0 and Tier 1, with Tier 2 enforced.
+
+---
+
 ## Project Sentinel
 
 Read only security watcher for a lean Linux server.
@@ -13,7 +32,7 @@ Architecture paper: [project-sentinel-architecture-paper.pdf](./project-sentinel
 - **SMB Field Report and Live Hardening (Dec 24, 2026): Shipped and verified.** Published the 5 page SMB Security Incident and Hardening Report analyzing 41,736 logged events and 39,202 blocked SSH probes with zero unauthorized logins ([sentinel-smb-security-incident-report-2026-12-24.pdf](./sentinel-smb-security-incident-report-2026-12-24.pdf)). Disabled SSH forwarding, moved `bot-memory` to a locked service account, and reached 100 of 100 baseline posture on the live server.
 - **Tier 1.1 (Dec 23, 2026): Read only baseline and reverted edit detection. Shipped and verified.** The approved baseline moved to a root owned file the watcher account cannot write, the no network probe now catches edits reverted between polls, and both watchers run in their own user namespace. 64 of 64 tests passing. systemd exposure score 1.5 to 1.3 on both watchers.
 - **Tier 1 (Dec 23, 2026): Hardening. Shipped and verified.** Unprivileged sandboxed services, self monitoring, an approved file baseline, an anti tamper watchdog, a reliable alert outbox, a hash chained audit trail and CIS inspired posture scoring. 46 of 46 tests passing. systemd exposure score 8.8 to 1.5.
-- **Tier 2 (coming soon): Commercial and multi tenant.** Workload isolation, guardrails as code, egress policy and write only off host telemetry.
+- **Tier 2 (Dec 26, 2026): Live on both hosts.** Probe signed file integrity with host encrypted keys, coverage of Python `site-packages/*.pth` startup loaders, an always alert monitor guard, posture refresh on package changes, a pinned component inventory, an AI risk taxonomy and semi active threat memory. 100 of 100 posture and 0 drift on both the production host and the staging, backup and watchdog host.
 
 ---
 
@@ -25,7 +44,7 @@ Architecture paper: [brain-api-architecture-paper.pdf](./brain-api-architecture-
 **Latest Milestones:**
 - **Paper revision (Dec 23, 2026):** Added top 1 accuracy (41 to 59 of 61) beside top 5 recall (48 to 61), explained past value scoring, clarified that the outcome loop starts empty and is agent reported, noted the open Phase 2 embedding and ranking decisions, and restored exact citation titles.
 - **Phase 1.5 (Dec 23, 2026): Identity, Trust, and Outcome Learning. Shipped and verified.** Added a token identity for every agent, strict scope isolation, server enforced trust levels, facts with validity dates, a pinned core, retrieval logging with outcome feedback, and a review queue for proposed changes. 82 of 82 tests passing. Top 5 recall on a self written benchmark rose from 78.7% to 100% (all gains on synonym questions), and top 1 accuracy from 41 to 59 of 61. About 15 MB of service memory under a 128 MB cap.
-- **Phase 2 (coming soon): PostgreSQL and `pgvector`.** Semantic retrieval behind the same API contract, planned for the upcoming server upgrade.
+- **Phase 2 (Dec 26, 2026): PostgreSQL, `pgvector` and local semantic retrieval. Live in production.** PostgreSQL 18.7 with `pgvector 0.8.1` bound to localhost, local offline embeddings, pre vector scope filtering, hybrid reciprocal rank fusion with abstention, secret redaction, write provenance with automatic quarantine of untrusted external writes, per service tokens and scoped delete. 97 of 97 records migrated with embeddings ready, and all Phase 1.5 routes still working.
 
 ---
 
