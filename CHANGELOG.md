@@ -13,6 +13,16 @@ Dedicated production Linux host plus an isolated staging, off host encrypted bac
 
 ---
 
+## Untrusted Context at Scale
+
+Indirect prompt injection, agent hijacking, and drift governance in multi agent ecosystems.
+Architecture paper: [untrusted-context-at-scale-architecture-paper.pdf](./untrusted-context-at-scale-architecture-paper.pdf)
+
+**Latest Milestones:**
+- **Architecture paper (Dec 27, 2026): Published.** A 12 page styled architecture paper PDF, matching the Brain API, Project Sentinel, and Lean AI Governance Stack papers. It reviews indirect prompt injection evidence from 2023 through December 2026, sets out defenses that enforce authority outside the model, and includes a practical checklist for protecting agents, an incident response runbook, and fleet governance for drift. The live stack is referenced lightly through the paper using the public pillars Lean AI Governance, Brain API, and Project Sentinel, at the architectural pattern level only.
+
+---
+
 ## Lean AI Governance Stack
 
 Separating advisory AI review from deterministic enforcement.

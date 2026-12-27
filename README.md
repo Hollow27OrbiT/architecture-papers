@@ -41,6 +41,7 @@ Rather than standalone experiments, each architecture paper documents one core l
 | **Project Sentinel Field Report** | Live Production Proof | 14 day analysis of 41,736 live security events for small and medium businesses (Dec 24, 2026) | [5 page PDF](./sentinel-smb-security-incident-report-2026-12-24.pdf) |
 | **Canon** | Verification Gate | Deterministic scripture verification gate for faithfulness.xyz, live in production (Dec 23, 2026) | [4 page PDF](./canon-architecture-paper.pdf) |
 | **The Lean AI Governance Stack** | AI Governance | Phase 1 core reference implementation built and verified, 15 of 15 self tests (updated Dec 26, 2026) | [10 page PDF](./lean-ai-governance-stack-architecture-paper.pdf) |
+| **Untrusted Context at Scale** | Agent Security and Governance | Public architecture paper on indirect prompt injection, agent hijacking, and drift governance across multi agent fleets (Dec 27, 2026) | [12 page PDF](./untrusted-context-at-scale-architecture-paper.pdf) |
 
 ## Public Share Safe Engineering Standard
 
@@ -135,6 +136,19 @@ Governing autonomous agents with more agents leaves probabilistic models judging
 - **Standards alignment:** Maps the stack to NIST AI RMF 1.0 and the SI RMF 2.0 draft, the OWASP Top 10 for Agentic Applications 2026 (`ASI01` to `ASI10`), and AIUC-1 (October 2026) reference controls, as design alignment rather than a certification claim.
 
 [Read the full 10 page PDF](./lean-ai-governance-stack-architecture-paper.pdf)
+
+### [Untrusted Context at Scale: Indirect Prompt Injection, Agent Hijacking, and Drift Governance in Multi-Agent Ecosystems](./untrusted-context-at-scale-architecture-paper.pdf)
+
+Large language model agents read instructions and retrieved data through the same channel, so text written by a stranger can steer software that holds a user's credentials. This 12 page architecture paper examines indirect prompt injection as a primary route to agent hijacking, and asks what changes when one operator runs many agents.
+
+**Published (December 27, 2026)**
+- **Evidence review:** Synthesizes benchmarks, open web measurement, vendor telemetry, and disclosed incidents from 2023 through December 2026, and separates opportunistic web payloads from adaptive attacks.
+- **One Key Idea:** Stop asking the model to police itself. Treat every token inside the context window as untrusted data, and enforce every permission, credential, memory write, and network boundary outside the model in deterministic code.
+- **Public stack, lightly woven through:** Grounds the design in the live two server production and staging watchdog pattern and three public pillars: Lean AI Governance for out of process action control, Brain API for scoped shared memory, and Project Sentinel for host integrity and independent watching.
+- **Practical guidance:** Includes a prioritized checklist for protecting agents today, an incident response runbook for hijacked agents, and fleet governance for behavioral drift.
+- **Public scope:** Describes the stack only at the architectural pattern level.
+
+[Read the full 12 page PDF](./untrusted-context-at-scale-architecture-paper.pdf)
 
 ## Ugh Money Gone: Working Papers and Field Notes
 
