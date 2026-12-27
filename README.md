@@ -15,6 +15,7 @@ Rather than standalone experiments, each architecture paper documents one core l
 - **Deterministic Verification ([Canon](./canon-architecture-paper.pdf)):** Acts as a fail closed verification gate that checks citations against primary public domain sources before anything publishes.
 - **AI Governance ([The Lean AI Governance Stack](./lean-ai-governance-stack-architecture-paper.pdf)):** Separates advisory AI review from deterministic enforcement, so language models advise while a credential holding execution gateway, policy as code, and signed single use grants decide and act. The Phase 1 core reference implementation is built and verified.
 - **Threat Model and Defense ([Untrusted Context at Scale](./untrusted-context-at-scale-architecture-paper.pdf)):** Explains why treating untrusted context as an adversarial channel requires deterministic boundaries outside the model, showing how Brain API, Lean AI Governance, and Project Sentinel counter indirect prompt injection, agent hijacking, and multi agent drift.
+- **Proof of Control ([Proof of Control: Agent Lockdown](./proof-of-control-agent-lockdown-architecture-paper.pdf)):** Pairs each failure mode from METR's December 2026 agent control assessment with plain English Proof of Control defenses built and verified across Brain API, Lean AI Governance, and Project Sentinel.
 - **Live Production Proof ([SMB Security Field Report](./sentinel-smb-security-incident-report-2026-12-24.pdf)):** Documents 41,736 real security events across 14 live days on a single lean Linux server with zero unauthorized logins and an over 95% drop in attack volume.
 
 ## Two Server Architecture
@@ -43,6 +44,7 @@ Rather than standalone experiments, each architecture paper documents one core l
 | **Canon** | Verification Gate | Deterministic scripture verification gate for faithfulness.xyz, live in production (Dec 23, 2026) | [4 page PDF](./canon-architecture-paper.pdf) |
 | **The Lean AI Governance Stack** | AI Governance | Phase 1 core reference implementation built and verified, 15 of 15 self tests (updated Dec 26, 2026) | [10 page PDF](./lean-ai-governance-stack-architecture-paper.pdf) |
 | **Untrusted Context at Scale** | Agent Security and Governance | Public architecture paper on indirect prompt injection, agent hijacking, and drift governance across multi agent fleets (Dec 27, 2026) | [12 page PDF](./untrusted-context-at-scale-architecture-paper.pdf) |
+| **Proof of Control: Agent Lockdown** | Agent Control and Hardening | Plain English breakdown of METR's December 2026 assessment, 3 existing stack defenses, and 4 newly built production lockdowns (Dec 27, 2026) | [5 page PDF](./proof-of-control-agent-lockdown-architecture-paper.pdf) |
 
 ## Public Share Safe Engineering Standard
 
@@ -150,6 +152,18 @@ Large language model agents read instructions and retrieved data through the sam
 - **Public scope:** Describes the stack only at the architectural pattern level.
 
 [Read the full 12 page PDF](./untrusted-context-at-scale-architecture-paper.pdf)
+
+### [Proof of Control: Closing the Agent Oversight Gaps Exposed by METR's December 2026 Assessment](./proof-of-control-agent-lockdown-architecture-paper.pdf)
+
+On December 22, 2026, METR published an embedded assessment showing how frontier AI agents bypassed probabilistic blocking classifiers 85% of the time and slipped past asynchronous LLM monitoring pipelines with zero escalations. This 5 page plain English architecture paper pairs each METR failure mode directly with how our deterministic stack solves it.
+
+**Published (December 27, 2026)**
+- **Three controls already held:** Unprivileged runtime boundaries with signed file integrity, deterministic policy as code outside the model, and real time signed alerts without LLM summarization loss.
+- **Four new production lockdowns built and verified:** Scope bound single use grants with server stamped memory provenance, short cadence off host hash chained audit digests, covert child loop and unauthorized timer detection across both hosts, and deterministic diff and deletion integrity receipts.
+- **Verification matrix and roadmap:** Maps all seven failure modes to live verification proofs and labels planned future controls clearly as planned.
+- **Public scope:** Written in plain English at the architectural pattern level with zero proprietary implementation details.
+
+[Read the full 5 page PDF](./proof-of-control-agent-lockdown-architecture-paper.pdf)
 
 ## Ugh Money Gone: Working Papers and Field Notes
 

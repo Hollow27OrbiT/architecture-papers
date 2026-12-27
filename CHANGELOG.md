@@ -13,6 +13,16 @@ Dedicated production Linux host plus an isolated staging, off host encrypted bac
 
 ---
 
+## Proof of Control: Agent Lockdown
+
+Plain English breakdown of METR's December 2026 agent control assessment and four newly verified deterministic lockdowns.
+Architecture paper: [proof-of-control-agent-lockdown-architecture-paper.pdf](./proof-of-control-agent-lockdown-architecture-paper.pdf)
+
+**Latest Milestones:**
+- **Architecture paper and 4 production lockdowns (Dec 27, 2026): Published and verified.** A 5 page styled architecture paper PDF matching the Brain API, Project Sentinel, Lean AI Governance Stack, and Untrusted Context at Scale papers. Pairs each failure mode from METR's December 22, 2026 assessment with plain English Proof of Control defenses, documenting three controls the stack already held plus four new verified lockdowns: scope bound single use grants with server stamped memory provenance, short cadence off host hash chained audit digests, covert loop and timer detection across both hosts, and deterministic diff and deletion integrity receipts.
+
+---
+
 ## Untrusted Context at Scale
 
 Indirect prompt injection, agent hijacking, and drift governance in multi agent ecosystems.
