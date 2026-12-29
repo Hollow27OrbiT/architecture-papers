@@ -188,6 +188,6 @@ Short, timely articles from Timothy Moore on money, markets and what matters now
 
 Live shipping milestones and traction across production web applications:
 - **[Live Product Shipping Logs (`CHANGELOG.md`)](./CHANGELOG.md)**
-  - **Faithfulness.xyz (`v1.64.0+`, 64+ releases):** [faithfulness.xyz/whats-new](https://faithfulness.xyz/whats-new) (live Bible and Blog search, private verse notes, Monday Night Prayers, and auth lockdown)
+  - **Faithfulness.xyz (`v1.65.0+`, 65+ releases):** [faithfulness.xyz/whats-new](https://faithfulness.xyz/whats-new) (live Bible and Blog search, private verse notes, Monday Night Prayers, and auth lockdown)
   - **Next Hang (`v1.56.0+`, 56+ releases):** [nexthang.xyz/whats-new](https://nexthang.xyz/whats-new) (one time OTP invite sign in and auth lockdown)
   - **Ugh Money Gone (2027 Edition, V5):** [ughmoneygone.com](https://ughmoneygone.com), with physical editions coming soon, [Working Papers](https://ughmoneygone.com/papers), and [Field Notes](https://ughmoneygone.com/notes/)

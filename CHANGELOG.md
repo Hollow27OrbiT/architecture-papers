@@ -79,12 +79,13 @@ Architecture paper: [canon-architecture-paper.pdf](./canon-architecture-paper.pd
 
 ---
 
-## Faithfulness.xyz (`v1.64.0`)
+## Faithfulness.xyz (`v1.65.0`)
 
 Free, ad-free public daily devotional and Scripture study web application.
 Full live release log: [faithfulness.xyz/whats-new](https://faithfulness.xyz/whats-new)
 
-**Latest Milestones (64+ releases since June 2026):**
+**Latest Milestones (65+ releases since June 2026):**
+- **v1.65.0 (Dec 25, 2026): Christmas Essays, Church Notes & Easier Finding.** Two new Christmas Day essays: "High Above, Still Stooping Low" on Psalm 113:3 and praise that is not tied to the weather of the day. Eight more pieces are now on Essays: "Great and Greatly to Be Praised" (Monday Night Prayer, December 14), "Come In, You Belong" (December 16). Monday Night Prayer is now a weekly series. Six more prayers are scheduled for Monday nights from December 28 through February 1, 2027.
 - **Search, Verse Notes, Monday Night Prayers, and Security Hardening (Dec 22 to Dec 24, 2026): Shipped and verified.** Added instant live search with suggestions across all 66 Bible books (`/bible`), full keyword and verse search on the Blog (`/blog`), private verse notes inside the Bible reader, and a six week scheduled rotation of Monday Night Prayers (Dec 28, 2026 through Feb 1, 2027). Cleaned up dependencies (including Zod 4) and locked down public auth signup and unused OAuth endpoints.
 - **v1.64.0 (Dec 20, 2026): Library Expansion and Illustrated Reader.** Published *Live Life How God Meant It: Kids' Edition* (eight illustrated graphic study stories, mobile and desktop page reader, plain-text option, and printable PDF with a seven-day challenge), plus a preview of the upcoming adult novel.
 - **v1.63.0 (Dec 13, 2026): Dedicated Knowledge Backend for Lum, Voice Chat, and Renewed Daily Spark.** Connected Ask Lum to a private knowledge server holding every devotion, essay, topic, 120 Biblical Virtues, and Spark card, synced daily at 9:00 AM PT with graceful fallback. Added optional voice conversation inside Chat with Lum, renewed Spark the Lamp with 60 Biblical Virtues paired with verbatim World English Bible verses, upgraded the Bible reader chapter routing and multi-part Read Aloud, and expanded Lum's seasonal wardrobe to 22 outfits.
